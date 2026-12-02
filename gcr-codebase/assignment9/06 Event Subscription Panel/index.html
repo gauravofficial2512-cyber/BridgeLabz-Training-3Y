@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Subscription Panel</title>
+    <style>
+        .topic {
+            border: 1px solid gray;
+            padding: 12px;
+            margin: 10px;
+        }
+        button {
+            margin: 5px;
+            padding: 8px;
+        }
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Event Subscription Panel</h1>
+    </header>
+    <main>
+        <h2>Subscription Topics</h2>
+        <div id="topics">
+            <div class="topic">
+                <span>Technology Updates</span>
+                <button class="subscribe">Subscribe</button>
+                <button class="unsubscribe">Unsubscribe</button>
+                <button class="remove">Remove</button>
+            </div>
+            <div class="topic">
+                <span>Sports Updates</span>
+                <button class="subscribe">Subscribe</button>
+                <button class="unsubscribe">Unsubscribe</button>
+                <button class="remove">Remove</button>
+            </div>
+            <div class="topic">
+                <span>Education Updates</span>
+                <button class="subscribe">Subscribe</button>
+                <button class="unsubscribe">Unsubscribe</button>
+                <button class="remove">Remove</button>
+            </div>
+            <div class="topic">
+                <span>Business Updates</span>
+                <button class="subscribe">Subscribe</button>
+                <button class="unsubscribe">Unsubscribe</button>
+                <button class="remove">Remove</button>
+            </div>
+            <div class="topic">
+                <span>Entertainment Updates</span>
+                <button class="subscribe">Subscribe</button>
+                <button class="unsubscribe">Unsubscribe</button>
+                <button class="remove">Remove</button>
+            </div>
+        </div>
+        <h3>Add New Topic</h3>
+        <input type="text" id="newTopic" placeholder="Enter topic name">
+        <button id="addTopic">Add Topic</button>
+        <p id="message"></p>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

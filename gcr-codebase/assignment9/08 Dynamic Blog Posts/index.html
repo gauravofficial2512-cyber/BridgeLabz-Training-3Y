@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Blog Posts</title>
+    <style>
+        .post {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+        }
+        .tag {
+            color: white;
+            background-color: green;
+            padding: 5px;
+            display: inline-block;
+            margin: 5px;
+        }
+        .highlight {
+            background-color: lightyellow;
+        }
+        button {
+            margin: 5px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dynamic Blog Posts</h1>
+    </header>
+    <main>
+        <input type="text" id="postTitle" placeholder="Enter post title">
+        <button id="addPost">Add New Post</button>
+        <input type="text" id="featuredTitle" placeholder="Enter featured post title">
+        <button id="featuredPost">Prepend Featured Post</button>
+        <button id="removePost">Remove Last Post</button>
+        <br><br>
+        <input type="text" id="tagName" placeholder="Enter tag name">
+        <input type="text" id="keyword" placeholder="Search keyword">
+        <section id="postList">
+            <article class="post">
+                <h3>Introduction to HTML</h3>
+                <p>HTML is used to create web pages.</p>
+                <button class="tagBefore">Add Tag Before</button>
+                <button class="tagAfter">Add Tag After</button>
+            </article>
+            <article class="post">
+                <h3>Learning CSS</h3>
+                <p>CSS is used to style websites.</p>
+                <button class="tagBefore">Add Tag Before</button>
+                <button class="tagAfter">Add Tag After</button>
+            </article>
+            <article class="post">
+                <h3>JavaScript Basics</h3>
+                <p>JavaScript makes websites interactive.</p>
+                <button class="tagBefore">Add Tag Before</button>
+                <button class="tagAfter">Add Tag After</button>
+            </article>
+            <article class="post">
+                <h3>Introduction to jQuery</h3>
+                <p>jQuery is a JavaScript library.</p>
+                <button class="tagBefore">Add Tag Before</button>
+                <button class="tagAfter">Add Tag After</button>
+            </article>
+            <article class="post">
+                <h3>Web Development</h3>
+                <p>Web development is used to build websites.</p>
+                <button class="tagBefore">Add Tag Before</button>
+                <button class="tagAfter">Add Tag After</button>
+            </article>
+        </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
